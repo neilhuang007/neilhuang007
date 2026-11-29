@@ -54,13 +54,13 @@
 ```
 [ LANGUAGES BREAKDOWN ]
 
-Java         --> 4,096,343 lines (62.6%)
+Java         --> 4,125,797 lines (62.7%)
 csv          --> 713,788 lines (10.9%)
-Python       --> 469,474 lines (7.2%)
-jsonl        --> 337,844 lines (5.2%)
-JavaScript   --> 308,011 lines (4.7%)
-Others       --> 617,896 lines (9.4%)
+Python       --> 471,552 lines (7.2%)
+jsonl        --> 337,844 lines (5.1%)
+JavaScript   --> 311,615 lines (4.7%)
+Others       --> 618,082 lines (9.4%)
 
-[ TOTAL LINES OF CODE: 6,543,356 ]
-[ COMMITS: 2,778 personal / 6,427 total (43.2%) ]
+[ TOTAL LINES OF CODE: 6,578,678 ]
+[ COMMITS: 2,800 personal / 6,463 total (43.3%) ]
 ```
