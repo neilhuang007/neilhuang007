@@ -1,18 +1,18 @@
 {
   "header": {
     "cloc_version": "git-stats-1.0",
-    "generated_at": "2026-11-29 06:05:11",
+    "generated_at": "2026-12-06 06:19:44",
     "report_source": "git log --numstat"
   },
   "SUM": {
     "blank": 0,
     "comment": 0,
-    "code": 6578678,
-    "nFiles": 74170
+    "code": 7060455,
+    "nFiles": 80268
   },
   "commits": {
-    "user": 2800,
-    "total": 6463
+    "user": 2917,
+    "total": 6544
   },
   "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Default/Top": {
     "nFiles": 4,
@@ -585,10 +585,10 @@
     "code": 2
   },
   "Python": {
-    "nFiles": 2697,
+    "nFiles": 2791,
     "blank": 0,
     "comment": 0,
-    "code": 471552
+    "code": 474402
   },
   "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/parcel_tracking_db/LOCK": {
     "nFiles": 4,
@@ -657,10 +657,10 @@
     "code": 2
   },
   "vsh": {
-    "nFiles": 57,
+    "nFiles": 71,
     "blank": 0,
     "comment": 0,
-    "code": 640
+    "code": 875
   },
   "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/Secure": {
     "nFiles": 4,
@@ -747,10 +747,10 @@
     "code": 6
   },
   "kts": {
-    "nFiles": 14,
+    "nFiles": 18,
     "blank": 0,
     "comment": 0,
-    "code": 336
+    "code": 342
   },
   "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Crashpad/metadata": {
     "nFiles": 4,
@@ -819,10 +819,10 @@
     "code": 2
   },
   "tsv": {
-    "nFiles": 36,
+    "nFiles": 40,
     "blank": 0,
     "comment": 0,
-    "code": 44272
+    "code": 50914
   },
   "MF": {
     "nFiles": 12,
@@ -1455,10 +1455,10 @@
     "code": 0
   },
   "conf": {
-    "nFiles": 45,
+    "nFiles": 47,
     "blank": 0,
     "comment": 0,
-    "code": 884
+    "code": 942
   },
   "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/Account": {
     "nFiles": 4,
@@ -1683,7 +1683,7 @@
     "code": 0
   },
   "ttf": {
-    "nFiles": 96,
+    "nFiles": 125,
     "blank": 0,
     "comment": 0,
     "code": 0
@@ -1779,10 +1779,10 @@
     "code": 18
   },
   "glsl": {
-    "nFiles": 17,
+    "nFiles": 32,
     "blank": 0,
     "comment": 0,
-    "code": 319
+    "code": 957
   },
   "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/Preferences": {
     "nFiles": 4,
@@ -1791,7 +1791,7 @@
     "code": 2
   },
   "db": {
-    "nFiles": 92,
+    "nFiles": 99,
     "blank": 0,
     "comment": 0,
     "code": 0
@@ -1864,6 +1864,12 @@
   },
   "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/commerce_subscription_db/LOG": {
     "nFiles": 4,
+    "blank": 0,
+    "comment": 0,
+    "code": 0
+  },
+  "DS_Store": {
+    "nFiles": 1,
     "blank": 0,
     "comment": 0,
     "code": 0
@@ -2121,10 +2127,10 @@
     "code": 4
   },
   "JavaScript": {
-    "nFiles": 3064,
+    "nFiles": 3098,
     "blank": 0,
     "comment": 0,
-    "code": 311615
+    "code": 311675
   },
   "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/discount_infos_db/LOCK": {
     "nFiles": 4,
@@ -2235,10 +2241,10 @@
     "code": 2
   },
   "Java": {
-    "nFiles": 45690,
+    "nFiles": 51128,
     "blank": 0,
     "comment": 0,
-    "code": 4125797
+    "code": 4592046
   },
   "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/shared_proto_db/LOCK": {
     "nFiles": 4,
@@ -2737,6 +2743,12 @@
     "blank": 0,
     "comment": 0,
     "code": 4
+  },
+  "sfk": {
+    "nFiles": 12,
+    "blank": 0,
+    "comment": 0,
+    "code": 0
   },
   "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Default/Favicons-journal": {
     "nFiles": 4,
@@ -3813,10 +3825,10 @@
     "code": 0
   },
   "gitignore": {
-    "nFiles": 249,
+    "nFiles": 254,
     "blank": 0,
     "comment": 0,
-    "code": 4259
+    "code": 4276
   },
   "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/LOCK": {
     "nFiles": 4,
@@ -3837,10 +3849,10 @@
     "code": 0
   },
   "csv": {
-    "nFiles": 328,
+    "nFiles": 332,
     "blank": 0,
     "comment": 0,
-    "code": 713788
+    "code": 714110
   },
   "tmp-render/chrome-profile/Default/Secure": {
     "nFiles": 4,
@@ -5427,10 +5439,10 @@
     "code": 24
   },
   "timer": {
-    "nFiles": 12,
+    "nFiles": 18,
     "blank": 0,
     "comment": 0,
-    "code": 114
+    "code": 138
   },
   "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Default/AutofillAiModelCache/LOCK": {
     "nFiles": 4,
@@ -5625,10 +5637,10 @@
     "code": 28
   },
   "service": {
-    "nFiles": 50,
+    "nFiles": 64,
     "blank": 0,
     "comment": 0,
-    "code": 667
+    "code": 751
   },
   "tmp-render/chrome-profile/Default/LOG": {
     "nFiles": 4,
@@ -6783,7 +6795,7 @@
     "code": 0
   },
   "jpg": {
-    "nFiles": 2,
+    "nFiles": 8,
     "blank": 0,
     "comment": 0,
     "code": 0
@@ -7107,10 +7119,10 @@
     "code": 6
   },
   "INI": {
-    "nFiles": 36,
+    "nFiles": 39,
     "blank": 0,
     "comment": 0,
-    "code": 1160
+    "code": 1243
   },
   "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/discount_infos_db/LOG": {
     "nFiles": 4,
@@ -7131,10 +7143,10 @@
     "code": 0
   },
   "iml": {
-    "nFiles": 56,
+    "nFiles": 61,
     "blank": 0,
     "comment": 0,
-    "code": 703
+    "code": 800
   },
   "tmp-render/chrome-profile-516250fae7274066945b2edb6cc374a4/Default/shared_proto_db/LOCK": {
     "nFiles": 4,
@@ -7215,10 +7227,10 @@
     "code": 0
   },
   "frag": {
-    "nFiles": 41,
+    "nFiles": 62,
     "blank": 0,
     "comment": 0,
-    "code": 1365
+    "code": 1715
   },
   "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/optimization_guide_hint_cache_store/LOG": {
     "nFiles": 4,
@@ -7701,10 +7713,10 @@
     "code": 0
   },
   "png": {
-    "nFiles": 3763,
+    "nFiles": 3911,
     "blank": 0,
     "comment": 0,
-    "code": 9
+    "code": 15
   },
   "tmp-render/chrome-profile-be1d796f91174442be03dee9799bcce3/Default/Shared": {
     "nFiles": 4,
@@ -8103,10 +8115,10 @@
     "code": 6
   },
   "ps1": {
-    "nFiles": 277,
+    "nFiles": 295,
     "blank": 0,
     "comment": 0,
-    "code": 16988
+    "code": 17738
   },
   "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Default/commerce_subscription_db/LOG": {
     "nFiles": 4,
@@ -8655,10 +8667,10 @@
     "code": 0
   },
   "qml": {
-    "nFiles": 20,
+    "nFiles": 56,
     "blank": 0,
     "comment": 0,
-    "code": 1550
+    "code": 2700
   },
   "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/ServerCertificate-journal": {
     "nFiles": 4,
@@ -8781,10 +8793,10 @@
     "code": 0
   },
   "Bourne Shell": {
-    "nFiles": 318,
+    "nFiles": 346,
     "blank": 0,
     "comment": 0,
-    "code": 15905
+    "code": 16737
   },
   "db-journal": {
     "nFiles": 200,
@@ -9141,10 +9153,10 @@
     "code": 1242
   },
   "example": {
-    "nFiles": 94,
+    "nFiles": 104,
     "blank": 0,
     "comment": 0,
-    "code": 895
+    "code": 929
   },
   "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/Network/Network": {
     "nFiles": 4,
@@ -9309,10 +9321,10 @@
     "code": 4
   },
   "fsh": {
-    "nFiles": 140,
+    "nFiles": 168,
     "blank": 0,
     "comment": 0,
-    "code": 3855
+    "code": 5145
   },
   "9/src/main/java/{com/github/haedus_industries/calculation/impl": {
     "nFiles": 2,
@@ -9333,7 +9345,7 @@
     "code": 2
   },
   "ogg": {
-    "nFiles": 10,
+    "nFiles": 122,
     "blank": 0,
     "comment": 0,
     "code": 0
