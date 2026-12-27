@@ -1,24 +1,30 @@
 {
   "header": {
     "cloc_version": "git-stats-1.0",
-    "generated_at": "2026-12-20 04:01:01",
+    "generated_at": "2026-12-27 04:46:51",
     "report_source": "git log --numstat"
   },
   "SUM": {
     "blank": 0,
     "comment": 0,
-    "code": 6387269,
-    "nFiles": 70475
+    "code": 7396348,
+    "nFiles": 73273
   },
   "commits": {
-    "user": 2943,
-    "total": 6646
+    "user": 2982,
+    "total": 6718
   },
   "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Default/Top": {
     "nFiles": 4,
     "blank": 0,
     "comment": 0,
     "code": 0
+  },
+  "python-version": {
+    "nFiles": 2,
+    "blank": 0,
+    "comment": 0,
+    "code": 2
   },
   "tmp-render/chrome-profile/Default/PersistentOriginTrials/LOG": {
     "nFiles": 4,
@@ -63,10 +69,10 @@
     "code": 0
   },
   "tex": {
-    "nFiles": 1676,
+    "nFiles": 1672,
     "blank": 0,
     "comment": 0,
-    "code": 60892
+    "code": 60784
   },
   "tmp-render/chrome-profile-60f0223416bd4e68aa734f01c26f81fc/Default/Segmentation": {
     "nFiles": 24,
@@ -518,6 +524,12 @@
     "comment": 0,
     "code": 2
   },
+  "ipynb": {
+    "nFiles": 32,
+    "blank": 0,
+    "comment": 0,
+    "code": 6258
+  },
   "tmp-render/chrome-profile-8fe1e67837324cdd9e074e9595a9b7e5/Default/Service": {
     "nFiles": 12,
     "blank": 0,
@@ -585,10 +597,10 @@
     "code": 2
   },
   "Python": {
-    "nFiles": 3009,
+    "nFiles": 3323,
     "blank": 0,
     "comment": 0,
-    "code": 486704
+    "code": 561796
   },
   "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/parcel_tracking_db/LOCK": {
     "nFiles": 4,
@@ -1569,10 +1581,10 @@
     "code": 2
   },
   "in": {
-    "nFiles": 26,
+    "nFiles": 24,
     "blank": 0,
     "comment": 0,
-    "code": 458
+    "code": 456
   },
   "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Last": {
     "nFiles": 4,
@@ -2115,10 +2127,10 @@
     "code": 4
   },
   "JavaScript": {
-    "nFiles": 3117,
+    "nFiles": 3129,
     "blank": 0,
     "comment": 0,
-    "code": 314383
+    "code": 315391
   },
   "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/discount_infos_db/LOCK": {
     "nFiles": 4,
@@ -2229,10 +2241,10 @@
     "code": 2
   },
   "Java": {
-    "nFiles": 45394,
+    "nFiles": 45398,
     "blank": 0,
     "comment": 0,
-    "code": 3891150
+    "code": 3891503
   },
   "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/shared_proto_db/LOCK": {
     "nFiles": 4,
@@ -2762,6 +2774,12 @@
     "comment": 0,
     "code": 4
   },
+  "egg-info/PKG-INFO": {
+    "nFiles": 2,
+    "blank": 0,
+    "comment": 0,
+    "code": 114
+  },
   "tmp-render/chrome-profile/Default/Network/NetworkDataMigrated": {
     "nFiles": 4,
     "blank": 0,
@@ -3105,10 +3123,10 @@
     "code": 0
   },
   "C": {
-    "nFiles": 211,
+    "nFiles": 213,
     "blank": 0,
     "comment": 0,
-    "code": 17487
+    "code": 18187
   },
   "tmp-render/chrome-profile-a06b529f3bd44a55b543a47fd548077e/Default/discounts_db/LOG": {
     "nFiles": 4,
@@ -3175,6 +3193,12 @@
     "blank": 0,
     "comment": 0,
     "code": 0
+  },
+  "1/PKG-INFO": {
+    "nFiles": 2,
+    "blank": 0,
+    "comment": 0,
+    "code": 114
   },
   "tmp-render/chrome-profile-b996b7db1b6a461682410c946862f5c2/Default/discounts_db/LOCK": {
     "nFiles": 4,
@@ -3807,10 +3831,10 @@
     "code": 0
   },
   "gitignore": {
-    "nFiles": 252,
+    "nFiles": 254,
     "blank": 0,
     "comment": 0,
-    "code": 4263
+    "code": 4327
   },
   "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/LOCK": {
     "nFiles": 4,
@@ -3831,10 +3855,10 @@
     "code": 0
   },
   "csv": {
-    "nFiles": 356,
+    "nFiles": 2822,
     "blank": 0,
     "comment": 0,
-    "code": 729450
+    "code": 1649000
   },
   "tmp-render/chrome-profile/Default/Secure": {
     "nFiles": 4,
@@ -6338,12 +6362,6 @@
     "comment": 0,
     "code": 6
   },
-  "fasta": {
-    "nFiles": 90,
-    "blank": 0,
-    "comment": 0,
-    "code": 8528
-  },
   "tmp-render/chrome-profile-b996b7db1b6a461682410c946862f5c2/Default/ServerCertificate-journal": {
     "nFiles": 4,
     "blank": 0,
@@ -6505,6 +6523,12 @@
     "blank": 0,
     "comment": 0,
     "code": 0
+  },
+  "f90": {
+    "nFiles": 18,
+    "blank": 0,
+    "comment": 0,
+    "code": 10776
   },
   "tmp-render/chrome-profile/Default/AutofillAiModelCache/LOG": {
     "nFiles": 4,
@@ -7089,10 +7113,10 @@
     "code": 6
   },
   "INI": {
-    "nFiles": 34,
+    "nFiles": 36,
     "blank": 0,
     "comment": 0,
-    "code": 1120
+    "code": 1140
   },
   "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/discount_infos_db/LOG": {
     "nFiles": 4,
@@ -7399,6 +7423,12 @@
     "blank": 0,
     "comment": 0,
     "code": 0
+  },
+  "1/utils/Makefile": {
+    "nFiles": 2,
+    "blank": 0,
+    "comment": 0,
+    "code": 62
   },
   "tmp-render/chrome-profile-60f0223416bd4e68aa734f01c26f81fc/Default/ClientCertificates/LOCK": {
     "nFiles": 4,
@@ -8085,10 +8115,10 @@
     "code": 6
   },
   "ps1": {
-    "nFiles": 307,
+    "nFiles": 319,
     "blank": 0,
     "comment": 0,
-    "code": 17918
+    "code": 18638
   },
   "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Default/commerce_subscription_db/LOG": {
     "nFiles": 4,
@@ -8744,6 +8774,12 @@
     "comment": 0,
     "code": 0
   },
+  "1/COPYING": {
+    "nFiles": 2,
+    "blank": 0,
+    "comment": 0,
+    "code": 1490
+  },
   "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/AutofillAiModelCache/LOCK": {
     "nFiles": 4,
     "blank": 0,
@@ -8763,10 +8799,10 @@
     "code": 0
   },
   "Bourne Shell": {
-    "nFiles": 384,
+    "nFiles": 392,
     "blank": 0,
     "comment": 0,
-    "code": 17769
+    "code": 17875
   },
   "db-journal": {
     "nFiles": 200,
@@ -8814,7 +8850,7 @@
     "nFiles": 38,
     "blank": 0,
     "comment": 0,
-    "code": 193
+    "code": 213
   },
   "tmp-render/chrome-profile/Breadcrumbs": {
     "nFiles": 4,
@@ -9253,6 +9289,12 @@
     "blank": 0,
     "comment": 0,
     "code": 4
+  },
+  "pyf": {
+    "nFiles": 12,
+    "blank": 0,
+    "comment": 0,
+    "code": 1268
   },
   "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/LOG": {
     "nFiles": 4,
